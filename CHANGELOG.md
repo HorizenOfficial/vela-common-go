@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.4.0]
+
+No changes from v0.3.0. Version bump only, to keep the tag aligned with `vela` v0.4.0.
+
 ## [0.3.0]
 
 ### Removed
